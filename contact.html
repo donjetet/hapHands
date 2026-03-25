@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="shortcut icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+        (function () {
+            emailjs.init("5Q12YM1fPZ-wsm0Jw");
+        })();
+    </script>
+</head>
+
+<body>
+    <div data-include="/components/header.html"></div>
+
+    <div class="contact-container">
+        <div class="contact-intro">
+            <h1>Want to know more about us?</h1>
+            <p>We’re always happy to hear from you. Whether you have questions about our services or want to
+                collaborate, fill out the form and we’ll get back to you as soon as possible.</p>
+        </div>
+
+        <div class="contact-section">
+            <div class="contact-card">
+                <h2>Contact Us</h2>
+                <form class="contact-form" id="contact-form">
+                    <input type="text" name="from_name" class="input" placeholder="Your Name" required>
+                    <input type="email" name="reply_to" class="input" placeholder="Your Email" required>
+                    <textarea name="message" class="input" placeholder="Write your message..." required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div id="form-loader" class="form-loader hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <div id="form-alert" class="form-alert">
+        <span class="icon"></span>
+        <span class="message"></span>
+        <button class="close">&times;</button>
+    </div>
+
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="/assets/js/contact.js"></script>
+    <script src="/assets/js/script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
