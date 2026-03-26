@@ -29,7 +29,7 @@ document
 
     loader.classList.remove("hidden");
 
-    emailjs.sendForm("service_cfvgti8", "template_iwrtou8", this).then(
+    emailjs.sendForm("service_yb0ynqr", "template_163z27s", this).then(
       function () {
         loader.classList.add("hidden");
         showAlert("Your message has been sent successfully!", "success");
